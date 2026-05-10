@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gideon Kimani | Data Analyst</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero { background: linear-gradient(135deg, #1e40af, #3b82f6); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-700">Gideon Kimani</h1>
+      <div class="hidden md:flex space-x-8 text-lg">
+        <a href="#about" class="hover:text-blue-600 transition">About</a>
+        <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+        <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+        <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+      </div>
+      <a href="#" class="bg-blue-600 text-white px-6 py-2.5 rounded-xl hover:bg-blue-700 transition font-medium">
+        Download CV
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero text-white py-32">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-5xl md:text-7xl font-bold mb-6">Gideon Kimani</h2>
+      <p class="text-3xl mb-6">Data Analyst</p>
+      <p class="text-xl max-w-2xl mx-auto opacity-90">
+        Transforming complex data into clear, actionable insights that drive business decisions
+      </p>
+      <div class="mt-12 flex justify-center gap-6">
+        <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" 
+                class="bg-white text-blue-700 font-semibold text-xl px-10 py-4 rounded-2xl hover:bg-gray-100 transition">
+          Get In Touch
+        </button>
+        <a href="#projects" class="border-2 border-white text-white font-semibold text-xl px-10 py-4 rounded-2xl hover:bg-white/10 transition">
+          View My Projects
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2 class="text-4xl font-bold mb-6">About Me</h2>
+          <p class="text-lg text-gray-600 leading-relaxed">
+            Passionate Data Analyst with strong expertise in SQL, Python, Power BI, and end-to-end data analysis. 
+            I specialize in turning raw data into meaningful insights through dashboards, statistical analysis, 
+            and clear visualizations.
+          </p>
+          <p class="text-lg text-gray-600 leading-relaxed mt-6">
+            Experienced in sales analytics, banking transaction analysis, flight performance, and customer behavior modeling.
+          </p>
+        </div>
+        <div class="bg-gray-100 h-96 rounded-3xl"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-24 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Technical Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="bg-white p-8 rounded-3xl shadow text-center hover:shadow-xl transition">
+          <i class="fa-solid fa-database text-4xl text-blue-600 mb-4"></i>
+          <h3 class="font-semibold text-xl">SQL</h3>
+        </div>
+        <div class="bg-white p-8 rounded-3xl shadow text-center hover:shadow-xl transition">
+          <i class="fa-solid fa-python text-4xl text-blue-600 mb-4"></i>
+          <h3 class="font-semibold text-xl">Python (Pandas, NumPy, Matplotlib)</h3>
+        </div>
+        <div class="bg-white p-8 rounded-3xl shadow text-center hover:shadow-xl transition">
+          <i class="fa-solid fa-chart-pie text-4xl text-blue-600 mb-4"></i>
+          <h3 class="font-semibold text-xl">Power BI & Tableau</h3>
+        </div>
+        <div class="bg-white p-8 rounded-3xl shadow text-center hover:shadow-xl transition">
+          <i class="fa-solid fa-file-excel text-4xl text-blue-600 mb-4"></i>
+          <h3 class="font-semibold text-xl">Excel + Data Modeling</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Featured Projects</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- Project 1 -->
+        <div class="border border-gray-200 rounded-3xl overflow-hidden hover:shadow-2xl transition">
+          <div class="h-56 bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center">
+            <span class="text-white text-4xl font-bold">Northwind</span>
+          </div>
+          <div class="p-7">
+            <h3 class="font-semibold text-xl mb-2">Northwind Sales Analytics</h3>
+            <p class="text-blue-600 text-sm mb-3">SQL • Python • SQLite</p>
+            <p class="text-gray-600">End-to-end sales, customer RFM, product performance, and employee analytics on the Northwind database.</p>
+            <a href="https://github.com/gideonkimani29/sales_analysis" target="_blank" 
+               class="text-blue-600 hover:underline mt-4 inline-block">View on GitHub →</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="border border-gray-200 rounded-3xl overflow-hidden hover:shadow-2xl transition">
+          <div class="h-56 bg-gradient-to-br from-emerald-600 to-teal-600 flex items-center justify-center">
+            <span class="text-white text-4xl font-bold">Banking</span>
+          </div>
+          <div class="p-7">
+            <h3 class="font-semibold text-xl mb-2">Banking Transaction Performance Dashboard</h3>
+            <p class="text-blue-600 text-sm mb-3">Power BI • Transaction Analytics</p>
+            <p class="text-gray-600">Comprehensive banking analytics dashboard for transaction performance monitoring.</p>
+            <a href="https://github.com/gideonkimani29/Banking-Analytics---Transaction-Performance-Dashboard" target="_blank" 
+               class="text-blue-600 hover:underline mt-4 inline-block">View on GitHub →</a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="border border-gray-200 rounded-3xl overflow-hidden hover:shadow-2xl transition">
+          <div class="h-56 bg-gradient-to-br from-purple-600 to-violet-600 flex items-center justify-center">
+            <span class="text-white text-4xl font-bold">Flights</span>
+          </div>
+          <div class="p-7">
+            <h3 class="font-semibold text-xl mb-2">US Flights Delay & Performance Analysis</h3>
+            <p class="text-blue-600 text-sm mb-3">SQL • Python • Matplotlib</p>
+            <p class="text-gray-600">Analysis of 605,765 US domestic flights focusing on delays, carriers, routes, and cancellations.</p>
+            <a href="https://github.com/gideonkimani29/fight_data_analysis" target="_blank" 
+               class="text-blue-600 hover:underline mt-4 inline-block">View on GitHub →</a>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="border border-gray-200 rounded-3xl overflow-hidden hover:shadow-2xl transition">
+          <div class="h-56 bg-gradient-to-br from-amber-600 to-orange-600 flex items-center justify-center">
+            <span class="text-white text-4xl font-bold">Sales</span>
+          </div>
+          <div class="p-7">
+            <h3 class="font-semibold text-xl mb-2">Sales Data Pipeline (dbt)</h3>
+            <p class="text-blue-600 text-sm mb-3">dbt • SQL • Data Modeling</p>
+            <p class="text-gray-600">Sales data transformation and modeling project using dbt (data build tool).</p>
+            <a href="https://github.com/gideonkimani29/SALES_PG" target="_blank" 
+               class="text-blue-600 hover:underline mt-4 inline-block">View on GitHub →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 bg-gray-900 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-8">Let's Connect</h2>
+      <p class="text-xl mb-12">Open to new opportunities, collaborations, or data projects.</p>
+      
+      <div class="grid md:grid-cols-3 gap-6 max-w-2xl mx-auto text-left">
+        <div class="bg-gray-800 p-6 rounded-3xl">
+          <i class="fa-solid fa-envelope text-2xl mb-4 text-blue-400"></i>
+          <p class="font-medium">Email</p>
+          <a href="mailto:gideonkimani29@gmail.com" class="text-blue-400 hover:underline">gideonkimani29@gmail.com</a>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-3xl">
+          <i class="fa-solid fa-phone text-2xl mb-4 text-blue-400"></i>
+          <p class="font-medium">Phone</p>
+          <a href="tel:+254796759011" class="text-blue-400 hover:underline">+254 796 759 011</a>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-3xl">
+          <i class="fa-brands fa-linkedin text-2xl mb-4 text-blue-400"></i>
+          <p class="font-medium">LinkedIn</p>
+          <a href="https://linkedin.com/in/gideon-kimani29" target="_blank" class="text-blue-400 hover:underline">linkedin.com/in/gideon-kimani29</a>
+        </div>
+      </div>
+
+      <form class="max-w-lg mx-auto mt-16 space-y-6">
+        <input type="text" placeholder="Your Name" class="w-full p-4 rounded-2xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-blue-500">
+        <input type="email" placeholder="Email Address" class="w-full p-4 rounded-2xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-blue-500">
+        <textarea placeholder="Your message or project details..." rows="6" class="w-full p-4 rounded-2xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-blue-500"></textarea>
+        <button type="submit" class="w-full bg-blue-600 py-4 rounded-2xl text-lg font-semibold hover:bg-blue-700 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-black text-white py-8 text-center">
+    <p>&copy; 2026 Gideon Kimani. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
